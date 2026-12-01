@@ -1,0 +1,18 @@
+# Ignore local student study data and caches
+data/*.json
+data/*.bak
+data/*.db
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
